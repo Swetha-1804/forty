@@ -1,0 +1,109 @@
+/* body{
+    background-image: url(./images/img1.jpeg);
+    background-repeat: no-repeat;
+    background-position:center;
+    height:100vh;
+    background-size: 800px;
+} */
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ main{
+    display: grid;
+    grid-template-columns: 40% 20% 40%;
+    grid-template-rows:320px 320px 320px ;
+ }
+ main>#art1{
+    background-image: url(./images/forty1.jpg);
+ }
+ main>#art2{
+    background-image: url(./images/forty2.jpg);
+    grid-column: span 2;
+ }
+ main>#art3{
+    background-image: url(./images/forty3.jpg);
+    grid-column: span 2;
+ }
+ main>#art4{
+    background-image: url(./images/forty4.jpg);
+ }
+ main>#art5{
+    background-image: url(./images/forty5.jpg);
+ }
+ main>#art6{
+    background-image:url(./images/forty6.jpg) ;
+    grid-column: span 2;
+ }
+ main>#art1>div{
+    background-color:#7ac0d9ea;
+    height: 100%;
+    transition: 2s;
+}
+ main>#art1>div:hover{
+    background-color:transparent ;
+ }
+ main>#art2>div{
+   background-color: #9086c2da;
+   height: 100%;
+   transition: 2s;
+ }
+ main>#art2>div:hover{
+   background-color: transparent;
+ }
+ main>#art3>div{
+   background-color: #e38f87d0;
+   height: 100%;
+   transition: 2s;
+ }
+  main>#art3>div:hover{
+   background-color: transparent;
+  }
+  main>#art4>div{
+   background-color:#d4a984d0;
+    height: 100%;
+   transition: 2s;
+  }
+  main>#art4>div:hover{
+   background-color: transparent;
+  }
+   main>#art5>div{
+   background-color:#7e97d0cf;
+    height: 100%;
+   transition: 2s;
+  }
+   main>#art5>div:hover{
+   background-color: transparent;
+   }
+   main>#art6>div{
+   background-color:#8bba9fd9;
+    height: 100%;
+   transition: 2s;
+  }
+   main>#art6>div:hover{
+   background-color: transparent;
+}
+main>article>div{
+   display: flex;
+   align-items: center;
+}
+main>article>div>div{
+  margin-left: 30px;
+  color: white;
+}
+main>article>div>div>h3{
+   font-size: 25px;
+   margin-bottom: 15px;
+}
+main>article>div>div>hr{
+   height: 3px;
+   border: none;
+   background-color: white;
+   margin-bottom: 15px;
+}
+main>article>div>div>p{
+   text-transform: uppercase;
+}
+ 
